@@ -1,4 +1,4 @@
-# 🕸️ ScrapBR 
+# 🕸️ ScrapBR
 
 Script Python que coleta automaticamente **manchetes de notícias**, **cotações financeiras** e **previsão do tempo**, salvando tudo em um arquivo JSON estruturado.
 
@@ -16,21 +16,21 @@ Script Python que coleta automaticamente **manchetes de notícias**, **cotaçõe
 
 ## 🛠️ Tecnologias
 
-| Biblioteca       | Uso                                      |
-|------------------|------------------------------------------|
-| `requests`       | Requisições HTTP para páginas e APIs     |
-| `beautifulsoup4` | Parsing e extração de conteúdo HTML      |
-| `json`           | Serialização e salvamento dos dados      |
-| `argparse`       | Interface de linha de comando            |
+| Biblioteca       | Uso                                  |
+| ---------------- | ------------------------------------ |
+| `requests`       | Requisições HTTP para páginas e APIs |
+| `beautifulsoup4` | Parsing e extração de conteúdo HTML  |
+| `json`           | Serialização e salvamento dos dados  |
+| `argparse`       | Interface de linha de comando        |
 
 ### APIs utilizadas (gratuitas, sem autenticação)
 
-| Fonte              | Dados                        |
-|--------------------|------------------------------|
-| G1 / Globo         | Manchetes e resumos          |
-| Agência Brasil     | Manchetes e resumos          |
-| AwesomeAPI         | Cotações USD, EUR e BTC      |
-| CPTEC / INPE       | Previsão do tempo            |
+| Fonte          | Dados                   |
+| -------------- | ----------------------- |
+| G1 / Globo     | Manchetes e resumos     |
+| Agência Brasil | Manchetes e resumos     |
+| AwesomeAPI     | Cotações USD, EUR e BTC |
+| CPTEC / INPE   | Previsão do tempo       |
 
 ---
 
@@ -39,11 +39,11 @@ Script Python que coleta automaticamente **manchetes de notícias**, **cotaçõe
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/web-scraper.git
-cd web-scraper
+git clone https://github.com/loopmon/scrap-BR.git
+cd scrap-BR
 ```
 
-### 2. Criar ambiente 
+### 2. Criar ambiente
 
 ```bash
 py -m venv venv
@@ -74,12 +74,12 @@ python scraper.py --cidade "Curitiba" --output dados_curitiba.json
 
 ### Argumentos disponíveis
 
-| Argumento   | Padrão            | Descrição                                       |
-|-------------|-------------------|-------------------------------------------------|
-| `--fonte`   | `agencia_brasil`  | Portal de notícias: `g1`, `agencia_brasil`, `ambas` |
-| `--limite`  | `10`              | Número máximo de manchetes por fonte            |
-| `--cidade`  | `São Paulo`       | Cidade para previsão do tempo                   |
-| `--output`  | `resultado.json`  | Caminho do arquivo JSON de saída                |
+| Argumento  | Padrão           | Descrição                                           |
+| ---------- | ---------------- | --------------------------------------------------- |
+| `--fonte`  | `agencia_brasil` | Portal de notícias: `g1`, `agencia_brasil`, `ambas` |
+| `--limite` | `10`             | Número máximo de manchetes por fonte                |
+| `--cidade` | `São Paulo`      | Cidade para previsão do tempo                       |
+| `--output` | `resultado.json` | Caminho do arquivo JSON de saída                    |
 
 ---
 
